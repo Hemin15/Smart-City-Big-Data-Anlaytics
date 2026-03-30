@@ -1,0 +1,26 @@
++-------------+--------+
+|         City|peak_aqi|
++-------------+--------+
+|    Ahmedabad|  3133.0|
+|     Guwahati|  1109.0|
+|     Amritsar|  1052.0|
+|     Gurugram|   966.0|
+|    Hyderabad|   877.0|
+|        Delhi|   762.0|
+|      Lucknow|   761.0|
+|   Jorapokhar|   655.0|
+|        Patna|   655.0|
+|      Talcher|   620.0|
+|       Jaipur|   556.0|
+|      Kolkata|   500.0|
+|      Chennai|   490.0|
+|    Bengaluru|   488.0|
+|Visakhapatnam|   408.0|
+|     Shillong|   394.0|
+| Brajrajnagar|   366.0|
+|   Chandigarh|   342.0|
+|       Bhopal|   319.0|
+|        Kochi|   319.0|
++-------------+--------+
+only showing top 20 rows
+

@@ -1,0 +1,129 @@
+Ahmedabad	Good	1
+Ahmedabad	Moderate	198
+Ahmedabad	Poor	238
+Ahmedabad	Satisfactory	43
+Ahmedabad	Severe	638
+Ahmedabad	Very Poor	216
+Aizawl	Good	83
+Aizawl	Satisfactory	28
+Amaravati	Good	158
+Amaravati	Moderate	219
+Amaravati	Poor	47
+Amaravati	Satisfactory	409
+Amaravati	Very Poor	8
+Amritsar	Good	84
+Amritsar	Moderate	448
+Amritsar	Poor	67
+Amritsar	Satisfactory	473
+Amritsar	Severe	7
+Amritsar	Very Poor	47
+Bengaluru	Good	115
+Bengaluru	Moderate	630
+Bengaluru	Poor	36
+Bengaluru	Satisfactory	1124
+Bengaluru	Very Poor	5
+Bhopal	Good	2
+Bhopal	Moderate	165
+Bhopal	Poor	31
+Bhopal	Satisfactory	76
+Bhopal	Very Poor	4
+Brajrajnagar	Good	14
+Brajrajnagar	Moderate	421
+Brajrajnagar	Poor	120
+Brajrajnagar	Satisfactory	122
+Brajrajnagar	Very Poor	36
+Chandigarh	Good	48
+Chandigarh	Moderate	74
+Chandigarh	Poor	20
+Chandigarh	Satisfactory	154
+Chandigarh	Very Poor	3
+Chennai	Good	12
+Chennai	Moderate	804
+Chennai	Poor	110
+Chennai	Satisfactory	941
+Chennai	Severe	6
+Chennai	Very Poor	11
+Coimbatore	Good	43
+Coimbatore	Moderate	13
+Coimbatore	Satisfactory	288
+Delhi	Good	21
+Delhi	Moderate	519
+Delhi	Poor	542
+Delhi	Satisfactory	158
+Delhi	Severe	239
+Delhi	Very Poor	520
+Ernakulam	Moderate	49
+Ernakulam	Satisfactory	104
+Gurugram	Good	21
+Gurugram	Moderate	454
+Gurugram	Poor	310
+Gurugram	Satisfactory	225
+Gurugram	Severe	95
+Gurugram	Very Poor	348
+Guwahati	Good	116
+Guwahati	Moderate	111
+Guwahati	Poor	69
+Guwahati	Satisfactory	135
+Guwahati	Severe	5
+Guwahati	Very Poor	58
+Hyderabad	Good	141
+Hyderabad	Moderate	958
+Hyderabad	Poor	54
+Hyderabad	Satisfactory	710
+Hyderabad	Severe	7
+Hyderabad	Very Poor	10
+Jaipur	Good	4
+Jaipur	Moderate	651
+Jaipur	Poor	110
+Jaipur	Satisfactory	317
+Jaipur	Severe	2
+Jaipur	Very Poor	10
+Jorapokhar	Good	10
+Jorapokhar	Moderate	451
+Jorapokhar	Poor	121
+Jorapokhar	Satisfactory	137
+Jorapokhar	Severe	18
+Jorapokhar	Very Poor	34
+Kochi	Moderate	74
+Kochi	Poor	2
+Kochi	Satisfactory	82
+Kolkata	Good	119
+Kolkata	Moderate	152
+Kolkata	Poor	119
+Kolkata	Satisfactory	285
+Kolkata	Severe	13
+Kolkata	Very Poor	66
+Lucknow	Good	15
+Lucknow	Moderate	578
+Lucknow	Poor	352
+Lucknow	Satisfactory	365
+Lucknow	Severe	110
+Lucknow	Very Poor	473
+Mumbai	Good	26
+Mumbai	Moderate	285
+Mumbai	Poor	35
+Mumbai	Satisfactory	428
+Mumbai	Very Poor	1
+Patna	Moderate	507
+Patna	Poor	236
+Patna	Satisfactory	171
+Patna	Severe	174
+Patna	Very Poor	371
+Shillong	Good	111
+Shillong	Moderate	10
+Shillong	Satisfactory	84
+Talcher	Good	19
+Talcher	Moderate	324
+Talcher	Poor	84
+Talcher	Satisfactory	150
+Talcher	Severe	24
+Talcher	Very Poor	97
+Thiruvananthapuram	Good	126
+Thiruvananthapuram	Moderate	154
+Thiruvananthapuram	Poor	4
+Thiruvananthapuram	Satisfactory	768
+Visakhapatnam	Good	52
+Visakhapatnam	Moderate	580
+Visakhapatnam	Poor	74
+Visakhapatnam	Satisfactory	447
+Visakhapatnam	Very Poor	18

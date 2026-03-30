@@ -1,0 +1,4 @@
+Clear	41.72
+Fog	40.98
+Rain	42.51
+Snow	43.23

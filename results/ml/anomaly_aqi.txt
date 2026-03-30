@@ -1,0 +1,28 @@
+AQI ANOMALIES:
++---------+-----+----------+
+|     City|  AQI|AQI_Bucket|
++---------+-----+----------+
+|Amaravati|310.0| Very Poor|
+|Amaravati|304.0| Very Poor|
+|Amaravati|312.0| Very Poor|
+|Amaravati|304.0| Very Poor|
+|Amaravati|306.0| Very Poor|
+|Amaravati|302.0| Very Poor|
+|Amaravati|298.0|      Poor|
+|Amaravati|302.0| Very Poor|
+|Amaravati|301.0| Very Poor|
+|Amaravati|287.0|      Poor|
+| Amritsar|463.0|    Severe|
+| Amritsar|320.0| Very Poor|
+| Amritsar|338.0| Very Poor|
+| Amritsar|395.0| Very Poor|
+| Amritsar|318.0| Very Poor|
+| Amritsar|308.0| Very Poor|
+| Amritsar|338.0| Very Poor|
+| Amritsar|356.0| Very Poor|
+| Amritsar|341.0| Very Poor|
+| Amritsar|304.0| Very Poor|
++---------+-----+----------+
+only showing top 20 rows
+
+TOTAL: 654
