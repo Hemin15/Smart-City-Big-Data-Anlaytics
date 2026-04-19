@@ -1,7 +1,7 @@
 import streamlit as st
 from pathlib import Path
 
-BASE = Path("/home/hemin/smartcity_project/charts")
+BASE = Path(__file__).resolve().parents[1] / "charts"
 
 st.set_page_config(
     page_title="Smart City Analytics",
