@@ -1,6 +1,6 @@
 from pyspark import SparkContext
 
-sc = SparkContext(appName="RDD Job 4 - City AQI")
+sc = SparkContext(appName="RDD Job 4 - City Peak AQI")
 
 data = sc.textFile("hdfs://localhost:9000/smartcity/pollution/air_quality_data.csv")
 
@@ -8,21 +8,15 @@ header = data.first()
 data = data.filter(lambda x: x != header)
 
 def parse(line):
-    fields = line.split(",")
+    f=line.split(",")
     try:
-        city = fields[0]
-        aqi = float(fields[14])
-        return (city, (aqi, 1))
+        return (f[0], float(f[14]))
     except:
-        return ("Unknown", (0, 0))
+        return ("Unknown",0)
 
-mapped = data.map(parse)
+result=data.map(parse).reduceByKey(max)
 
-reduced = mapped.reduceByKey(lambda a, b: (a[0]+b[0], a[1]+b[1]))
-
-avg = reduced.mapValues(lambda x: x[0]/x[1] if x[1] != 0 else 0)
-
-for r in avg.collect():
+for r in result.takeOrdered(10,key=lambda x:-x[1]):
     print(r)
 
 sc.stop()

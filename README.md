@@ -1,48 +1,42 @@
-# Smart City Big Data Analytics Platform
+# 🚦 Smart City Big Data Analytics Platform
 
-## Tech Stack
-- Hadoop (HDFS, MapReduce)
-- Spark (RDD, SQL, MLlib)
-- Python (PySpark, Hadoop Streaming)
+## Overview
+An end-to-end smart city analytics system built using Hadoop and Apache Spark for traffic monitoring, pollution intelligence, machine learning prediction, and real-time streaming.
 
 ## Workflow
-Data → HDFS → MapReduce → Spark → ML → Streaming → Dashboard
+Data Sources → HDFS → MapReduce → Spark RDD → Spark SQL → MLlib → Streaming → Dashboard
+
+## Technologies
+- Hadoop HDFS
+- Hadoop MapReduce
+- Apache Spark
+- Spark SQL
+- Spark MLlib
+- PySpark
+- Streamlit
 
 ## Datasets
 - traffic_data.csv
 - air_quality_data.csv
-...
+- city_hour.csv
+- station_day.csv
+- station_hour.csv
+- stations.csv
 
 ## Features
-- traffic congestion analysis
-- pollution trend analysis
-- predictive modeling
+- Traffic congestion analysis
+- Pollution trend analysis
+- Traffic prediction (91.4%)
+- AQI forecasting (RMSE 29.26)
+- Real-time traffic alerts
+- Interactive dashboard
 
+## Results
+- 5 MapReduce Jobs
+- 5 Spark RDD Jobs
+- 12 Spark SQL Queries
+- 8 Visual Charts
+- 3 ML Models
 
-## Architecture Flow:
-
-Data Sources
-↓
-HDFS Storage
-↓
-MapReduce Processing
-↓
-Spark RDD
-↓
-Spark SQL / DataFrames
-↓
-MLlib Models
-↓
-Structured Streaming
-↓
-Dashboard Visualization
-
-## Model Results:
-
-Traffic Prediction Accuracy: 91%
-AQI Prediction RMSE: 28
-AQI Classification Accuracy: (78%)
-
-Anomaly Detection:
-- Traffic anomalies detected using contextual thresholds
-- AQI anomalies detected using statistical methods
+## Authors
+Team Project

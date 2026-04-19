@@ -1,28 +1,8 @@
-AQI ANOMALIES:
-+---------+-----+----------+
-|     City|  AQI|AQI_Bucket|
-+---------+-----+----------+
-|Amaravati|310.0| Very Poor|
-|Amaravati|304.0| Very Poor|
-|Amaravati|312.0| Very Poor|
-|Amaravati|304.0| Very Poor|
-|Amaravati|306.0| Very Poor|
-|Amaravati|302.0| Very Poor|
-|Amaravati|298.0|      Poor|
-|Amaravati|302.0| Very Poor|
-|Amaravati|301.0| Very Poor|
-|Amaravati|287.0|      Poor|
-| Amritsar|463.0|    Severe|
-| Amritsar|320.0| Very Poor|
-| Amritsar|338.0| Very Poor|
-| Amritsar|395.0| Very Poor|
-| Amritsar|318.0| Very Poor|
-| Amritsar|308.0| Very Poor|
-| Amritsar|338.0| Very Poor|
-| Amritsar|356.0| Very Poor|
-| Amritsar|341.0| Very Poor|
-| Amritsar|304.0| Very Poor|
-+---------+-----+----------+
-only showing top 20 rows
-
-TOTAL: 654
+Traceback (most recent call last):
+  File "/home/hemin/smartcity_project/scripts/ml/anomaly_aqi.py", line 10, in <module>
+    ).dropna()
+      ^^^^^^^^
+  File "/home/hemin/spark/python/lib/pyspark.zip/pyspark/sql/dataframe.py", line 4349, in dropna
+  File "/home/hemin/spark/python/lib/py4j-0.10.9.7-src.zip/py4j/java_gateway.py", line 1322, in __call__
+  File "/home/hemin/spark/python/lib/pyspark.zip/pyspark/errors/exceptions/captured.py", line 185, in deco
+pyspark.errors.exceptions.captured.AnalysisException: [UNRESOLVED_COLUMN.WITH_SUGGESTION] A column or function parameter with name `PM2`.`5` cannot be resolved. Did you mean one of the following? [`City`, `Date`, `PM2`.`5`, `PM10`, `NO`, `NO2`, `NOx`, `NH3`, `CO`, `SO2`, `O3`, `Benzene`, `Toluene`, `Xylene`, `AQI`, `AQI_Bucket`].

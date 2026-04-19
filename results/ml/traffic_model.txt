@@ -1,11 +1,27 @@
-TRAFFIC ACCURACY: 0.9140225179119754
+ACCURACY : 0.9864300626304802
+F1 : 0.9863523086364803
+WEIGHTEDPRECISION : 0.98654597351996
+WEIGHTEDRECALL : 0.9864300626304802
+
+CONFUSION MATRIX:
++-----+----------+-----+
+|label|prediction|count|
++-----+----------+-----+
+|  1.0|       1.0|  270|
+|  0.0|       1.0|    2|
+|  2.0|       2.0|   73|
+|  1.0|       0.0|    5|
+|  2.0|       1.0|    6|
+|  0.0|       0.0|  602|
++-----+----------+-----+
+
 FEATURE IMPORTANCE:
-Vehicle_Count: 0.44230375801067423
-Traffic_Speed_kmh: 0.23495259114963543
-Road_Occupancy_%: 0.2149183743649981
-Accident_Report: 0.09864124826102585
-Ride_Sharing_Demand: 0.0015091755724982645
-Parking_Availability: 0.001220728898187727
-Emission_Levels_g_km: 0.001443418645660788
-Energy_Consumption_L_h: 0.0022340014178906637
-hour: 0.0027767036794289933
+Vehicle_Count : 0.39589056254590277
+Traffic_Speed_kmh : 0.22998136267758895
+Road_Occupancy_% : 0.23935851769907754
+Accident_Report : 0.09762415889133727
+Ride_Sharing_Demand : 0.007720833648993555
+Parking_Availability : 0.00718001546416392
+Emission_Levels_g_km : 0.007936246725899038
+Energy_Consumption_L_h : 0.0071108275851545204
+hour : 0.0071974747618825975

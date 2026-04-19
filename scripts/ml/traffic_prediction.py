@@ -9,45 +9,66 @@ spark = SparkSession.builder.appName("Traffic Prediction").getOrCreate()
 
 df = spark.read.csv(
     "hdfs://localhost:9000/smartcity/traffic/traffic_data.csv",
-    header=True, inferSchema=True
+    header=True,
+    inferSchema=True
 ).dropna()
 
-# add hour feature
-df = df.withColumn("hour", hour(df["Timestamp"]))
+df = df.withColumn("hour", hour("Timestamp"))
 
-# encode labels
-traffic_indexer = StringIndexer(inputCol="Traffic_Condition", outputCol="label")
+label_indexer = StringIndexer(
+    inputCol="Traffic_Condition",
+    outputCol="label"
+)
 
-# features
 features = [
-    "Vehicle_Count", "Traffic_Speed_kmh", "Road_Occupancy_%",
-    "Accident_Report", "Ride_Sharing_Demand",
-    "Parking_Availability", "Emission_Levels_g_km",
-    "Energy_Consumption_L_h", "hour"
+    "Vehicle_Count",
+    "Traffic_Speed_kmh",
+    "Road_Occupancy_%",
+    "Accident_Report",
+    "Ride_Sharing_Demand",
+    "Parking_Availability",
+    "Emission_Levels_g_km",
+    "Energy_Consumption_L_h",
+    "hour"
 ]
 
-assembler = VectorAssembler(inputCols=features, outputCol="features")
+assembler = VectorAssembler(
+    inputCols=features,
+    outputCol="features"
+)
 
-rf = RandomForestClassifier(labelCol="label", featuresCol="features", numTrees=20)
+rf = RandomForestClassifier(
+    labelCol="label",
+    featuresCol="features",
+    numTrees=50,
+    maxDepth=10,
+    seed=42
+)
 
-pipeline = Pipeline(stages=[traffic_indexer, assembler, rf])
+pipeline = Pipeline(stages=[label_indexer, assembler, rf])
 
-train, test = df.randomSplit([0.8, 0.2])
+train, test = df.randomSplit([0.8,0.2], seed=42)
+
 model = pipeline.fit(train)
 
-predictions = model.transform(test)
+pred = model.transform(test)
 
-evaluator = MulticlassClassificationEvaluator(metricName="accuracy")
-accuracy = evaluator.evaluate(predictions)
+for metric in ["accuracy","f1","weightedPrecision","weightedRecall"]:
+    score = MulticlassClassificationEvaluator(
+        labelCol="label",
+        predictionCol="prediction",
+        metricName=metric
+    ).evaluate(pred)
 
-print("TRAFFIC ACCURACY:", accuracy)
+    print(metric.upper(), ":", score)
 
-# feature importance
+print("\nCONFUSION MATRIX:")
+pred.groupBy("label","prediction").count().show()
+
 rf_model = model.stages[-1]
-importances = rf_model.featureImportances
 
 print("FEATURE IMPORTANCE:")
-for i, col_name in enumerate(features):
-    print(f"{col_name}: {importances[i]}")
+for i,f in enumerate(features):
+    print(f, ":", rf_model.featureImportances[i])
 
 spark.stop()

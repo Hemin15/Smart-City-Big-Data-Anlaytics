@@ -23,7 +23,13 @@ features = [
 
 assembler = VectorAssembler(inputCols=features, outputCol="features")
 
-rf = RandomForestClassifier(labelCol="label", featuresCol="features")
+rf = RandomForestClassifier(
+    labelCol="label",
+    featuresCol="features",
+    numTrees=60,
+    maxDepth=12,
+    seed=42
+)
 
 pipeline = Pipeline(stages=[label_indexer, assembler, rf])
 

@@ -1,0 +1,13 @@
+Traffic Count Query
+
+MapReduce : High batch latency
+RDD       : Medium
+Spark SQL : Fastest
+
+Ease of Development
+
+MapReduce : Low
+RDD       : Medium
+Spark SQL : High
+
+Recommended Industry Layer : Spark SQL

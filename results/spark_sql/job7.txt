@@ -1,16 +1,15 @@
-Traceback (most recent call last):
-  File "/home/hemin/smartcity_project/scripts/spark/sql/sql_job7.py", line 9, in <module>
-    result = spark.sql("""
-             ^^^^^^^^^^^^^
-  File "/home/hemin/spark/python/lib/pyspark.zip/pyspark/sql/session.py", line 1631, in sql
-  File "/home/hemin/spark/python/lib/py4j-0.10.9.7-src.zip/py4j/java_gateway.py", line 1322, in __call__
-  File "/home/hemin/spark/python/lib/pyspark.zip/pyspark/errors/exceptions/captured.py", line 185, in deco
-pyspark.errors.exceptions.captured.AnalysisException: [UNRESOLVED_COLUMN.WITH_SUGGESTION] A column or function parameter with name `station_id` cannot be resolved. Did you mean one of the following? [`StationId`, `Date`, `Benzene`, `Toluene`, `Xylene`].; line 2 pos 7;
-'GlobalLimit 10
-+- 'LocalLimit 10
-   +- 'Sort ['avg_aqi DESC NULLS LAST], true
-      +- 'Aggregate ['station_id], ['station_id, avg(AQI#31) AS avg_aqi#49]
-         +- SubqueryAlias station
-            +- View (`station`, [StationId#17,Date#18,PM2.5#19,PM10#20,NO#21,NO2#22,NOx#23,NH3#24,CO#25,SO2#26,O3#27,Benzene#28,Toluene#29,Xylene#30,AQI#31,AQI_Bucket#32])
-               +- Relation [StationId#17,Date#18,PM2.5#19,PM10#20,NO#21,NO2#22,NOx#23,NH3#24,CO#25,SO2#26,O3#27,Benzene#28,Toluene#29,Xylene#30,AQI#31,AQI_Bucket#32] csv
++---------+------------------+
+|StationId|           avg_aqi|
++---------+------------------+
+|    GJ001|452.12293853073464|
+|    DL002| 355.7902716361339|
+|    DL028| 294.3036684782609|
+|    DL038|271.78530424799084|
+|    DL020| 269.0977653631285|
+|    DL015| 260.8638443935927|
+|    DL010| 260.6400911161731|
+|    DL008|258.01762114537445|
+|    DL034| 257.9120879120879|
+|    UP016|253.97165991902833|
++---------+------------------+
 

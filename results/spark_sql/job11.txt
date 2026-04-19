@@ -1,0 +1,27 @@
+STATE WISE STATION COUNT
++--------------+-------------+
+|state         |station_count|
++--------------+-------------+
+|Delhi         |38           |
+|Haryana       |29           |
+|Karnataka     |10           |
+|Maharashtra   |10           |
+|West Bengal   |7            |
+|Telangana     |6            |
+|Bihar         |6            |
+|Tamil Nadu    |5            |
+|Uttar Pradesh |5            |
+|Rajasthan     |3            |
+|Odisha        |2            |
+|Kerala        |2            |
+|Andhra Pradesh|2            |
+|Madhya Pradesh|1            |
+|Punjab        |1            |
+|Mizoram       |1            |
+|Jharkhand     |1            |
+|Gujarat       |1            |
+|Chandigarh    |1            |
+|Assam         |1            |
+|Meghalaya     |1            |
++--------------+-------------+
+
