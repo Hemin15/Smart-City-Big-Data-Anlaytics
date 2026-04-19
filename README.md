@@ -38,5 +38,3 @@ Data Sources → HDFS → MapReduce → Spark RDD → Spark SQL → MLlib → St
 - 8 Visual Charts
 - 3 ML Models
 
-## Authors
-Team Project
